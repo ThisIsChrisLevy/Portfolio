@@ -4,7 +4,7 @@ Plain HTML and CSS. There is nothing to install or build. Open `index.html` in a
 
 ## 1. Your files
 
-Everything in `assets/` is ready to publish.
+All the files sit together, with no folders.
 
 - `resume.pdf`: the resume link on both pages
 - `soa-report.pdf`: the SOA report
@@ -14,16 +14,12 @@ To update your resume, save the new one as `resume.pdf` and replace the old file
 
 ## 2. When the interest rate project is done
 
-Edit the last section of `projects.html`. Put the chart in `assets/` and add your code link.
+Edit the last section of `projects.html`. Upload the chart next to the other files and add your code link.
 
 ## 3. Put it online with GitHub Pages
 
-1. Create a public GitHub repository named `ThisIsChrisLevy.github.io`.
-2. Choose **Add file > Upload files** and drag in everything inside this folder, including `assets/`. `index.html` must sit at the top level, not inside another folder.
-3. Commit to `main`.
-4. Go to **Settings > Pages**. Under **Source** choose **Deploy from a branch**, then `main` and `/ (root)`, and save.
-5. After a few minutes the site is live at `https://ThisIsChrisLevy.github.io/`.
+1. Upload every file to the main page of this repository.
+2. Go to **Settings > Pages**. Choose **Deploy from a branch**, then `main` and `/ (root)`, and save.
+3. After a few minutes the site is live at `https://thisischrislevy.github.io/Portfolio/`.
 
-Any other repository name also works; the address is then `https://ThisIsChrisLevy.github.io/REPO_NAME/`. Links are written as `assets/...` without a leading slash so they work in both cases.
-
-Everything in a public repository is public, including old versions of files. Don't upload raw case data.
+Everything in a public repository is public, including old versions of files.
