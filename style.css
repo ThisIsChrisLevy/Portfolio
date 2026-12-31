@@ -1,0 +1,42 @@
+/* Plain and fast: system fonts, no scripts, no web fonts. */
+body {
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+  max-width: 700px;
+  background: #FFFFFF;
+  color: #111111;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+  -webkit-text-size-adjust: 100%;
+}
+h1, h2 { font-family: Georgia, "Times New Roman", serif; line-height: 1.25; }
+h1 { margin: 0 0 8px; font-size: 26px; }
+h2 { margin: 0 0 8px; font-size: 20px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+
+a:link { color: #0000EE; }
+a:visited { color: #551A8B; }
+
+hr { margin: 22px 0; border: 0; border-top: 1px solid #CCCCCC; }
+
+.nav a { display: inline-block; padding: 4px 0; }
+
+table { width: 100%; margin: 0 0 14px; border-collapse: collapse; }
+th, td {
+  padding: 7px 9px;
+  border: 1px solid #CCCCCC;
+  text-align: left;
+  vertical-align: top;
+}
+
+img {
+  display: block;
+  box-sizing: border-box;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #CCCCCC;
+}
+.caption { margin-top: 4px; font-size: 13px; }
